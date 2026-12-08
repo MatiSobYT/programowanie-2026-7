@@ -1,10 +1,10 @@
 # Details
 
-Date : 2026-11-28 13:44:32
+Date : 2026-12-08 19:16:41
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 263 files,  7373 codes, 59 comments, 24 blanks, all 7456 lines
+Total : 275 files,  7908 codes, 59 comments, 24 blanks, all 7991 lines
 
 [Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
@@ -15,6 +15,16 @@ Total : 263 files,  7373 codes, 59 comments, 24 blanks, all 7456 lines
 | [BlackJack/blackjackV2.cpp](/BlackJack/blackjackV2.cpp) | C++ | 124 | 3 | 0 | 127 |
 | [BlackJack/blackjackV3.cpp](/BlackJack/blackjackV3.cpp) | C++ | 145 | 5 | 0 | 150 |
 | [BlackJack/blackjackV4.cpp](/BlackJack/blackjackV4.cpp) | C++ | 190 | 10 | 0 | 200 |
+| [Classes/1.cpp](/Classes/1.cpp) | C++ | 14 | 0 | 0 | 14 |
+| [Classes/10.cpp](/Classes/10.cpp) | C++ | 19 | 0 | 0 | 19 |
+| [Classes/2.cpp](/Classes/2.cpp) | C++ | 15 | 0 | 0 | 15 |
+| [Classes/3.cpp](/Classes/3.cpp) | C++ | 16 | 0 | 0 | 16 |
+| [Classes/4.cpp](/Classes/4.cpp) | C++ | 14 | 0 | 0 | 14 |
+| [Classes/5.cpp](/Classes/5.cpp) | C++ | 17 | 0 | 0 | 17 |
+| [Classes/6.cpp](/Classes/6.cpp) | C++ | 17 | 0 | 0 | 17 |
+| [Classes/7.cpp](/Classes/7.cpp) | C++ | 18 | 0 | 0 | 18 |
+| [Classes/8.cpp](/Classes/8.cpp) | C++ | 17 | 0 | 0 | 17 |
+| [Classes/9.cpp](/Classes/9.cpp) | C++ | 24 | 0 | 0 | 24 |
 | [File Operations/Both/1.cpp](/File%20Operations/Both/1.cpp) | C++ | 21 | 0 | 0 | 21 |
 | [File Operations/Both/10.cpp](/File%20Operations/Both/10.cpp) | C++ | 30 | 0 | 0 | 30 |
 | [File Operations/Both/2.cpp](/File%20Operations/Both/2.cpp) | C++ | 21 | 0 | 0 | 21 |
@@ -205,6 +215,8 @@ Total : 263 files,  7373 codes, 59 comments, 24 blanks, all 7456 lines
 | [Maps/Zadanka 27\_11/8.cpp](/Maps/Zadanka%2027_11/8.cpp) | C++ | 25 | 0 | 0 | 25 |
 | [Maps/Zadanka 27\_11/9.cpp](/Maps/Zadanka%2027_11/9.cpp) | C++ | 25 | 0 | 0 | 25 |
 | [Maps/Zadanka 27\_11/test.cpp](/Maps/Zadanka%2027_11/test.cpp) | C++ | 12 | 0 | 0 | 12 |
+| [Powtorzenie C++/1.cpp](/Powtorzenie%20C++/1.cpp) | C++ | 157 | 0 | 0 | 157 |
+| [Powtorzenie C++/2.cpp](/Powtorzenie%20C++/2.cpp) | C++ | 207 | 0 | 0 | 207 |
 | [README.md](/README.md) | Markdown | 3 | 0 | 0 | 3 |
 | [RPG/56.cpp](/RPG/56.cpp) | C++ | 79 | 3 | 0 | 82 |
 | [RPG/57.cpp](/RPG/57.cpp) | C++ | 119 | 3 | 0 | 122 |

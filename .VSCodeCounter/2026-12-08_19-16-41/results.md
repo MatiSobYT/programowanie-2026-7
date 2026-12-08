@@ -1,17 +1,17 @@
 # Summary
 
-Date : 2026-11-28 13:44:32
+Date : 2026-12-08 19:16:41
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 263 files,  7373 codes, 59 comments, 24 blanks, all 7456 lines
+Total : 275 files,  7908 codes, 59 comments, 24 blanks, all 7991 lines
 
 Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
 ## Languages
 | language | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| C++ | 245 | 6,518 | 37 | 3 | 6,558 |
+| C++ | 257 | 7,053 | 37 | 3 | 7,093 |
 | HTML | 11 | 605 | 11 | 15 | 631 |
 | PostCSS | 5 | 208 | 11 | 0 | 219 |
 | Markdown | 2 | 42 | 0 | 6 | 48 |
@@ -19,9 +19,10 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 ## Directories
 | path | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| . | 263 | 7,373 | 59 | 24 | 7,456 |
+| . | 275 | 7,908 | 59 | 24 | 7,991 |
 | . (Files) | 2 | 42 | 0 | 6 | 48 |
 | BlackJack | 4 | 570 | 21 | 0 | 591 |
+| Classes | 10 | 171 | 0 | 0 | 171 |
 | File Operations | 28 | 531 | 0 | 0 | 531 |
 | File Operations\\Both | 10 | 244 | 0 | 0 | 244 |
 | File Operations\\Reading | 8 | 170 | 0 | 0 | 170 |
@@ -52,6 +53,7 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 | Maps\\Histogramy | 2 | 54 | 0 | 0 | 54 |
 | Maps\\Zadanka 24_11 | 10 | 246 | 0 | 0 | 246 |
 | Maps\\Zadanka 27_11 | 21 | 675 | 0 | 0 | 675 |
+| Powtorzenie C++ | 2 | 364 | 0 | 0 | 364 |
 | RPG | 4 | 462 | 12 | 0 | 474 |
 | Strings pt1 | 10 | 147 | 0 | 0 | 147 |
 | Strings pt2 | 10 | 224 | 0 | 0 | 224 |
