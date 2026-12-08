@@ -1,0 +1,5 @@
+Nazwa: Ziomek Cena: 5.2 Ilosci: 12
+Nazwa: Majster Cena: 65 Ilosci: 2
+Nazwa: Lewko Cena: 6.78 Ilosci: 23
+Nazwa: Prawko Cena: 2.45 Ilosci: 66
+Nazwa: Cep Cena: 23 Ilosci: 4
