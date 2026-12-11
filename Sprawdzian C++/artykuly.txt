@@ -1,0 +1,15 @@
+Mysz
+70
+4
+Gamepda
+220
+6
+Klawiatura
+300
+1
+Antena
+20
+2
+Monitor
+4500
+3

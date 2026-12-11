@@ -1,17 +1,17 @@
 # Summary
 
-Date : 2026-12-08 19:16:41
+Date : 2026-12-11 17:39:42
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 275 files,  7908 codes, 59 comments, 24 blanks, all 7991 lines
+Total : 276 files,  8170 codes, 59 comments, 24 blanks, all 8253 lines
 
 Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
 ## Languages
 | language | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| C++ | 257 | 7,053 | 37 | 3 | 7,093 |
+| C++ | 258 | 7,315 | 37 | 3 | 7,355 |
 | HTML | 11 | 605 | 11 | 15 | 631 |
 | PostCSS | 5 | 208 | 11 | 0 | 219 |
 | Markdown | 2 | 42 | 0 | 6 | 48 |
@@ -19,7 +19,7 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 ## Directories
 | path | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| . | 275 | 7,908 | 59 | 24 | 7,991 |
+| . | 276 | 8,170 | 59 | 24 | 8,253 |
 | . (Files) | 2 | 42 | 0 | 6 | 48 |
 | BlackJack | 4 | 570 | 21 | 0 | 591 |
 | Classes | 10 | 171 | 0 | 0 | 171 |
@@ -55,6 +55,7 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 | Maps\\Zadanka 27_11 | 21 | 675 | 0 | 0 | 675 |
 | Powtorzenie C++ | 2 | 364 | 0 | 0 | 364 |
 | RPG | 4 | 462 | 12 | 0 | 474 |
+| Sprawdzian C++ | 1 | 262 | 0 | 0 | 262 |
 | Strings pt1 | 10 | 147 | 0 | 0 | 147 |
 | Strings pt2 | 10 | 224 | 0 | 0 | 224 |
 | Vectors X Functions pt1 | 10 | 300 | 0 | 0 | 300 |

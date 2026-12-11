@@ -1,10 +1,10 @@
 # Details
 
-Date : 2026-12-08 19:16:41
+Date : 2026-12-11 17:39:42
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 275 files,  7908 codes, 59 comments, 24 blanks, all 7991 lines
+Total : 276 files,  8170 codes, 59 comments, 24 blanks, all 8253 lines
 
 [Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
@@ -222,6 +222,7 @@ Total : 275 files,  7908 codes, 59 comments, 24 blanks, all 7991 lines
 | [RPG/57.cpp](/RPG/57.cpp) | C++ | 119 | 3 | 0 | 122 |
 | [RPG/58.cpp](/RPG/58.cpp) | C++ | 132 | 3 | 0 | 135 |
 | [RPG/Fight\_with\_the\_Ghost\_Final.cpp](/RPG/Fight_with_the_Ghost_Final.cpp) | C++ | 132 | 3 | 0 | 135 |
+| [Sprawdzian C++/sprawdzian.cpp](/Sprawdzian%20C++/sprawdzian.cpp) | C++ | 262 | 0 | 0 | 262 |
 | [Strings pt1/1.cpp](/Strings%20pt1/1.cpp) | C++ | 9 | 0 | 0 | 9 |
 | [Strings pt1/10.cpp](/Strings%20pt1/10.cpp) | C++ | 26 | 0 | 0 | 26 |
 | [Strings pt1/2.cpp](/Strings%20pt1/2.cpp) | C++ | 9 | 0 | 0 | 9 |
