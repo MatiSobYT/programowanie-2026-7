@@ -1,10 +1,10 @@
 # Details
 
-Date : 2026-12-11 17:39:42
+Date : 2026-12-11 17:44:55
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 276 files,  8170 codes, 59 comments, 24 blanks, all 8253 lines
+Total : 279 files,  8380 codes, 65 comments, 24 blanks, all 8469 lines
 
 [Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
@@ -111,6 +111,9 @@ Total : 276 files,  8170 codes, 59 comments, 24 blanks, all 8253 lines
 | [Functions C++ pt4/55.cpp](/Functions%20C++%20pt4/55.cpp) | C++ | 71 | 0 | 0 | 71 |
 | [HTML/18\_09.html](/HTML/18_09.html) | HTML | 28 | 0 | 2 | 30 |
 | [HTML/25\_09.html](/HTML/25_09.html) | HTML | 101 | 2 | 12 | 115 |
+| [HTML/CSS/11\_12/1.html](/HTML/CSS/11_12/1.html) | HTML | 47 | 0 | 0 | 47 |
+| [HTML/CSS/11\_12/assets/styl.css](/HTML/CSS/11_12/assets/styl.css) | PostCSS | 85 | 6 | 0 | 91 |
+| [HTML/CSS/11\_12/assets/style.css](/HTML/CSS/11_12/assets/style.css) | PostCSS | 78 | 0 | 0 | 78 |
 | [HTML/CSS/30\_10-13\_11.html](/HTML/CSS/30_10-13_11.html) | HTML | 38 | 9 | 0 | 47 |
 | [HTML/CSS/Float and Flexbox/assets/flexbox.css](/HTML/CSS/Float%20and%20Flexbox/assets/flexbox.css) | PostCSS | 31 | 3 | 0 | 34 |
 | [HTML/CSS/Float and Flexbox/assets/float.css](/HTML/CSS/Float%20and%20Flexbox/assets/float.css) | PostCSS | 30 | 1 | 0 | 31 |

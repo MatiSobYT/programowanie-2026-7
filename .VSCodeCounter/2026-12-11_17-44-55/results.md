@@ -1,10 +1,10 @@
 # Summary
 
-Date : 2026-12-11 17:39:42
+Date : 2026-12-11 17:44:55
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 276 files,  8170 codes, 59 comments, 24 blanks, all 8253 lines
+Total : 279 files,  8380 codes, 65 comments, 24 blanks, all 8469 lines
 
 Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
@@ -12,14 +12,14 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 | language | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | C++ | 258 | 7,315 | 37 | 3 | 7,355 |
-| HTML | 11 | 605 | 11 | 15 | 631 |
-| PostCSS | 5 | 208 | 11 | 0 | 219 |
+| HTML | 12 | 652 | 11 | 15 | 678 |
+| PostCSS | 7 | 371 | 17 | 0 | 388 |
 | Markdown | 2 | 42 | 0 | 6 | 48 |
 
 ## Directories
 | path | files | code | comment | blank | total |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| . | 276 | 8,170 | 59 | 24 | 8,253 |
+| . | 279 | 8,380 | 65 | 24 | 8,469 |
 | . (Files) | 2 | 42 | 0 | 6 | 48 |
 | BlackJack | 4 | 570 | 21 | 0 | 591 |
 | Classes | 10 | 171 | 0 | 0 | 171 |
@@ -31,10 +31,13 @@ Summary / [Details](details.md) / [Diff Summary](diff.md) / [Diff Details](diff-
 | Functions C++ pt2 | 20 | 327 | 0 | 0 | 327 |
 | Functions C++ pt3 | 15 | 345 | 0 | 0 | 345 |
 | Functions C++ pt4 | 10 | 330 | 0 | 0 | 330 |
-| HTML | 16 | 813 | 22 | 15 | 850 |
+| HTML | 19 | 1,023 | 28 | 15 | 1,066 |
 | HTML (Files) | 2 | 129 | 2 | 14 | 145 |
-| HTML\\CSS | 10 | 334 | 20 | 0 | 354 |
+| HTML\\CSS | 13 | 544 | 26 | 0 | 570 |
 | HTML\\CSS (Files) | 1 | 38 | 9 | 0 | 47 |
+| HTML\\CSS\\11_12 | 3 | 210 | 6 | 0 | 216 |
+| HTML\\CSS\\11_12 (Files) | 1 | 47 | 0 | 0 | 47 |
+| HTML\\CSS\\11_12\\assets | 2 | 163 | 6 | 0 | 169 |
 | HTML\\CSS\\Float and Flexbox | 8 | 224 | 4 | 0 | 228 |
 | HTML\\CSS\\Float and Flexbox (Files) | 4 | 88 | 0 | 0 | 88 |
 | HTML\\CSS\\Float and Flexbox\\assets | 4 | 136 | 4 | 0 | 140 |
