@@ -1,0 +1,91 @@
+*{
+padding: 0;
+margin: 0;
+}
+body{
+font-family: sans-serif;
+background-color: rgb(221, 207, 160);
+}
+/* header h1{
+text-align: center;
+} */
+header {
+background-color: bisque;
+height: 60px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+aside{
+    float: left;
+    width: 15%;
+    background-color: blueviolet;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+main{
+    float: left;
+    width: 85%;
+    /* padding: 2px;
+    box-sizing: border-box; */
+    background-color: brown;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+nav{
+    clear: both;
+    height: 100px;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    background-color: violet;
+    margin: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    background-color: cornflowerblue;
+    /* display: block; */
+    width: 50px;
+    height: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 1s;
+}
+footer{
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+footer p{
+    text-align: right;
+    padding: 3px;
+}
+a:hover{
+    background-color: black;
+    color: wheat;
+    padding: 20px;
+    transition: 1s;
+}
+img{
+    height: auto;
+    width: 200px;
+    border: 5px white solid;
+    transition: 1s;
+}
+img:hover{
+    border: 5px yellow solid;
+    box-shadow: 0 0 20px black;
+    transition: 1s;
+}
