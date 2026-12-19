@@ -1,0 +1,56 @@
+*{
+    font-family: sans-serif;
+    font-size: 16px;
+}
+form{
+    width: 40%; /* max-width: 40%; */
+    border-color: green;
+    border-width: 4px;
+    border-style: solid;
+    border-radius: 5px;
+    background-color: tan;
+    padding: 20px;
+    /* box-sizing: border-box; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+label{
+    width: 48%;
+    margin-bottom: 10px;
+}
+input[type=text]{
+    width: 45%;
+    box-sizing: border-box;
+    padding: 2px;
+}
+select{
+    width: 45%;
+    box-sizing: border-box;
+    padding: 2px;
+    margin-bottom: 10px;
+}
+input[type=submit]{
+    width: 100%;
+    margin-bottom: 8px 0;
+    background-color: lightsalmon;
+}
+input[type=textarea]{
+    width: 45%;
+    box-sizing: border-box;
+    padding: 2px;
+    min-height: 150px;
+    background-color: rgb(136, 57, 57);
+}
+input:hover, select:hover{
+    background-color: lightgreen;
+}
+input:hover::placeholder{
+    color: lightseagreen;
+}
+input::placeholder, select{
+    color: lightcoral;
+}
+input{
+    margin-bottom: 10px;
+}

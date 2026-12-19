@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <h1>Kontakt</h1><br>
+    <p>Napisz do nas wiadomosc</p><br>
+    <form action="index.php" method="get">
+        <label for="imie">Imie: </label>
+        <input type="text" name="imie" id="imie" placeholder="Wpisz imie">
+        <label for="nazwisko">Nazwisko: </label>
+        <input type="text" name="nazwisko" id="nazwisko" placeholder="Wpisz nazwisko">
+        <label for="miasto">Miejscowosc:</label>
+        <select name="miasto" id="miasto">
+            <option value="Lodz" selected>Lodz</option>
+            <option value="Pabianice">Pabianice</option>
+            <option value="Zgierz">Zgierz</option>
+            <option value="Lutomiersk">Lutomiersk</option>
+        </select>
+        <label for="feedback">Tresc wiadomosci:</label>
+        <input type="textarea" id="feedback" name="feedback" placeholder="Napisz cos...">
+        <input type="submit" value="Wysylka">
+    </form>
+</body>
+</html>
