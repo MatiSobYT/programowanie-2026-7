@@ -1,10 +1,10 @@
 # Details
 
-Date : 2026-12-11 17:44:55
+Date : 2026-12-23 21:38:24
 
 Directory d:\\GitHub\\programowanie-2026-7
 
-Total : 279 files,  8380 codes, 65 comments, 24 blanks, all 8469 lines
+Total : 291 files,  9119 codes, 66 comments, 24 blanks, all 9209 lines
 
 [Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
 
@@ -109,11 +109,22 @@ Total : 279 files,  8380 codes, 65 comments, 24 blanks, all 8469 lines
 | [Functions C++ pt4/53.cpp](/Functions%20C++%20pt4/53.cpp) | C++ | 41 | 0 | 0 | 41 |
 | [Functions C++ pt4/54.cpp](/Functions%20C++%20pt4/54.cpp) | C++ | 42 | 0 | 0 | 42 |
 | [Functions C++ pt4/55.cpp](/Functions%20C++%20pt4/55.cpp) | C++ | 71 | 0 | 0 | 71 |
+| [Ghost Holiday Special/1.cpp](/Ghost%20Holiday%20Special/1.cpp) | C++ | 17 | 0 | 0 | 17 |
+| [Ghost Holiday Special/2.cpp](/Ghost%20Holiday%20Special/2.cpp) | C++ | 29 | 0 | 0 | 29 |
+| [Ghost Holiday Special/3.cpp](/Ghost%20Holiday%20Special/3.cpp) | C++ | 29 | 0 | 0 | 29 |
+| [Ghost Holiday Special/4.cpp](/Ghost%20Holiday%20Special/4.cpp) | C++ | 28 | 0 | 0 | 28 |
+| [Ghost Holiday Special/5.cpp](/Ghost%20Holiday%20Special/5.cpp) | C++ | 37 | 0 | 0 | 37 |
+| [Ghost Holiday Special/6.cpp](/Ghost%20Holiday%20Special/6.cpp) | C++ | 28 | 0 | 0 | 28 |
+| [Ghost Holiday Special/7.cpp](/Ghost%20Holiday%20Special/7.cpp) | C++ | 60 | 0 | 0 | 60 |
+| [Ghost Holiday Special/8.cpp](/Ghost%20Holiday%20Special/8.cpp) | C++ | 28 | 0 | 0 | 28 |
+| [Ghost Holiday Special/9.cpp](/Ghost%20Holiday%20Special/9.cpp) | C++ | 135 | 0 | 0 | 135 |
 | [HTML/18\_09.html](/HTML/18_09.html) | HTML | 28 | 0 | 2 | 30 |
 | [HTML/25\_09.html](/HTML/25_09.html) | HTML | 101 | 2 | 12 | 115 |
 | [HTML/CSS/11\_12/1.html](/HTML/CSS/11_12/1.html) | HTML | 47 | 0 | 0 | 47 |
 | [HTML/CSS/11\_12/assets/styl.css](/HTML/CSS/11_12/assets/styl.css) | PostCSS | 85 | 6 | 0 | 91 |
 | [HTML/CSS/11\_12/assets/style.css](/HTML/CSS/11_12/assets/style.css) | PostCSS | 78 | 0 | 0 | 78 |
+| [HTML/CSS/18\_12/1.html](/HTML/CSS/18_12/1.html) | HTML | 29 | 0 | 0 | 29 |
+| [HTML/CSS/18\_12/assets/style.css](/HTML/CSS/18_12/assets/style.css) | PostCSS | 55 | 1 | 0 | 56 |
 | [HTML/CSS/30\_10-13\_11.html](/HTML/CSS/30_10-13_11.html) | HTML | 38 | 9 | 0 | 47 |
 | [HTML/CSS/Float and Flexbox/assets/flexbox.css](/HTML/CSS/Float%20and%20Flexbox/assets/flexbox.css) | PostCSS | 31 | 3 | 0 | 34 |
 | [HTML/CSS/Float and Flexbox/assets/float.css](/HTML/CSS/Float%20and%20Flexbox/assets/float.css) | PostCSS | 30 | 1 | 0 | 31 |
@@ -226,6 +237,7 @@ Total : 279 files,  8380 codes, 65 comments, 24 blanks, all 8469 lines
 | [RPG/58.cpp](/RPG/58.cpp) | C++ | 132 | 3 | 0 | 135 |
 | [RPG/Fight\_with\_the\_Ghost\_Final.cpp](/RPG/Fight_with_the_Ghost_Final.cpp) | C++ | 132 | 3 | 0 | 135 |
 | [Sprawdzian C++/sprawdzian.cpp](/Sprawdzian%20C++/sprawdzian.cpp) | C++ | 262 | 0 | 0 | 262 |
+| [Sprawdzian C++/sprawdzian\_full.cpp](/Sprawdzian%20C++/sprawdzian_full.cpp) | C++ | 264 | 0 | 0 | 264 |
 | [Strings pt1/1.cpp](/Strings%20pt1/1.cpp) | C++ | 9 | 0 | 0 | 9 |
 | [Strings pt1/10.cpp](/Strings%20pt1/10.cpp) | C++ | 26 | 0 | 0 | 26 |
 | [Strings pt1/2.cpp](/Strings%20pt1/2.cpp) | C++ | 9 | 0 | 0 | 9 |

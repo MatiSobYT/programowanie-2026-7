@@ -4,3 +4,4 @@
 .VSCodeCounter/**/*
 !.VSCodeCounter/**/
 !.VSCodeCounter/**/*.md
+Szrot/**
